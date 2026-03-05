@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BootStrap web page</title>
+
+    <!-- =============================================
+         Bootstrap CSS — loaded from local node_modules
+         Provides all Bootstrap utility classes and components
+         ============================================= -->
+    <link
+      rel="stylesheet"
+      href="./bootStrap/node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+  </head>
+
+  <body id="page-top">
+    <!-- id="page-top" is used by the navbar brand link to scroll back to top -->
+
+    <!-- =============================================
+         NAVBAR — Fixed at the top of the page
+         - navbar-dark     : light text color for dark backgrounds
+         - fixed-top       : stays visible while scrolling
+         - shadow-sm       : adds a small shadow below the navbar
+         ============================================= -->
+    <nav
+      class="navbar navbar-expand navbar-dark fixed-top py-3 bg-white shadow-sm"
+      id="mainNav"
+    >
+      <div class="container px-4 px-lg-5">
+        <!-- Brand / Logo — clicking it scrolls back to top -->
+        <a class="navbar-brand fw-bold text-secondary" href="#page-top"
+          >Start Bootstrap</a
+        >
+
+        <!-- Navigation Links — ms-auto pushes them to the right -->
+        <div class="navbar-nav-scroll">
+          <ul class="navbar-nav ms-auto flex-row">
+            <!-- Each link scrolls to a section using its id -->
+            <li class="nav-item">
+              <a class="nav-link fw-bold text-secondary px-2" href="#about"
+                >About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-bold text-secondary px-2" href="#services"
+                >Services</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-bold text-secondary px-2" href="#portfolio"
+                >Portfolio</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-bold text-secondary px-2" href="#contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- END NAVBAR -->
+
+    <!-- =============================================
+         HERO / HEADER SECTION
+         - Full screen height (min-height: 100vh)
+         - Background image with a dark overlay using linear-gradient
+         - Text is centered both horizontally and vertically
+         ============================================= -->
+    <header
+      class="masthead text-white text-center d-flex style-header"
+      style="
+        background:
+          linear-gradient(
+            to bottom,
+            rgba(92, 77, 66, 0.8) 0%,
+            /* dark brown overlay — top */ rgba(92, 77, 66, 0.8) 100%
+              /* dark brown overlay — bottom */
+          ),
+          url(&quot;https://startbootstrap.github.io/startbootstrap-creative/assets/img/bg-masthead.jpg&quot;);
+        background-size: cover; /* image covers the full area */
+        background-position: center; /* image is centered */
+        min-height: 100vh; /* takes full viewport height */
+      "
+    >
+      <!-- my-auto centers content vertically inside the flex header -->
+      <div class="container px-4 px-lg-5 my-auto">
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+          <div class="col-lg-8">
+            <!-- Main Heading -->
+            <h1 class="text-white font-weight-bold display-4">
+              Your Favorite Place for Free Bootstrap Themes
+            </h1>
+
+            <!-- Decorative horizontal divider line -->
+            <hr
+              style="
+                border: 2px solid #f05f40;
+                width: 3rem;
+                margin: auto;
+                opacity: 1;
+              "
+              class="my-4"
+            />
+
+            <!-- Subtitle paragraph -->
+            <p class="text-white-75 mb-5 fs-5">
+              Start Bootstrap can help you build better websites using the
+              Bootstrap framework! Just download a theme and start customizing,
+              no strings attached!
+            </p>
+
+            <!-- CTA Button — scrolls down to About section -->
+            <a
+              class="btn btn-primary btn-xl rounded-pill px-5 py-3 text-uppercase fw-bold"
+              style="background-color: #f05f40; border: none"
+              href="#about"
+            >
+              Find Out More
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- END HERO SECTION -->
+
+    <!-- =============================================
+         ABOUT SECTION
+         - Orange/coral background (#f05f40)
+         - Centered white text
+         - id="about" is the anchor target from navbar
+         ============================================= -->
+    <section
+      class="page-section py-5"
+      style="background-color: #f05f40"
+      id="about"
+    >
+      <div class="container px-4 px-lg-5 py-5">
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+          <div class="col-lg-8 text-center text-white">
+            <!-- Section heading -->
+            <h2 class="mt-0">We've got what you need!</h2>
+
+            <!-- Divider line (light version for dark background) -->
+            <hr class="divider divider-light" />
+
+            <!-- Description paragraph -->
+            <p class="opacity-75 mb-4 py-5">
+              Start Bootstrap has everything you need to get your new website up
+              and running in no time! Choose one of our open source, free to
+              download, and easy to use themes! No strings attached!
+            </p>
+
+            <!-- Button — scrolls to Services section -->
+            <a
+              class="btn btn-light btn-xl text-uppercase rounded-pill"
+              href="#services"
+            >
+              Get Started!
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END ABOUT SECTION -->
+
+    <!-- =============================================
+         SERVICES SECTION
+         - White background (default)
+         - 4 equal columns using Bootstrap grid
+         - id="services" is the anchor target from navbar
+         ============================================= -->
+    <section class="page-section py-5" id="services">
+      <div class="container px-4 px-lg-5">
+        <!-- Section heading -->
+        <h2 class="text-center mt-0 py-5">At Your Service</h2>
+        <hr class="divider" />
+
+        <!-- 4 Service Cards in a row -->
+        <!-- col-lg-3 = 4 columns on large screens | col-md-6 = 2 columns on medium screens -->
+        <div class="row gx-4 gx-lg-5">
+          <!-- Service Card 1 -->
+          <div class="col-lg-3 col-md-6 text-center py-5">
+            <div class="mt-5">
+              <h3 class="h4 mb-2 p-2">Sturdy Themes</h3>
+              <p class="text-muted mb-0">
+                Our themes are updated regularly to keep them bug free!
+              </p>
+            </div>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="col-lg-3 col-md-6 text-center py-5">
+            <div class="mt-5">
+              <h3 class="h4 mb-2 p-2">Up to Date</h3>
+              <p class="text-muted mb-0">
+                All dependencies are kept current to keep things fresh.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="col-lg-3 col-md-6 text-center py-5">
+            <div class="mt-5">
+              <h3 class="h4 mb-2 p-2">Ready to Publish</h3>
+              <p class="text-muted mb-0">
+                You can use this design as is, or you can make changes!
+              </p>
+            </div>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div class="col-lg-3 col-md-6 text-center py-5">
+            <div class="mt-5">
+              <h3 class="h4 mb-2 p-2">Made with Love</h3>
+              <p class="text-muted mb-0">
+                Is it really open source if it's not made with love?
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- END Service Cards Row -->
+      </div>
+    </section>
+    <!-- END SERVICES SECTION -->
+
+    <!-- =============================================
+         PORTFOLIO SECTION
+         - Full-width image grid (no container padding)
+         - 6 images in a 3-column layout
+         - id="portfolio" is the anchor target from navbar
+         - g-0 removes gaps between images
+         ============================================= -->
+    <div id="portfolio">
+      <div class="container-fluid p-0 py-5">
+        <div class="row g-0 py-5">
+          <!-- Portfolio Image 1 -->
+          <div class="col-lg-4 col-sm-6">
+            <img
+              class="img-fluid"
+              src="assets/img/portfolio/thumbnails/1.jpg"
+              alt="Portfolio 1"
+            />
+          </div>
+
+          <!-- Portfolio Image 2 -->
+          <div class="col-lg-4 col-sm-6">
+            <img
+              class="img-fluid"
+              src="assets/img/portfolio/thumbnails/2.jpg"
+              alt="Portfolio 2"
+            />
+          </div>
+
+          <!-- Portfolio Image 3 -->
+          <div class="col-lg-4 col-sm-6">
+            <img
+              class="img-fluid"
+              src="assets/img/portfolio/thumbnails/3.jpg"
+              alt="Portfolio 3"
+            />
+          </div>
+
+          <!-- Portfolio Image 4 -->
+          <div class="col-lg-4 col-sm-6">
+            <img
+              class="img-fluid"
+              src="assets/img/portfolio/thumbnails/4.jpg"
+              alt="Portfolio 4"
+            />
+            >
+          </div>
+
+          <!-- Portfolio Image 5 -->
+          <div class="col-lg-4 col-sm-6">
+            <img
+              class="img-fluid"
+              src="assets/img/portfolio/thumbnails/5.jpg"
+              alt="Portfolio 5"
+            />
+          </div>
+
+          <!-- Portfolio Image 6 -->
+          <div class="col-lg-4 col-sm-6">
+            <img
+              class="img-fluid"
+              src="assets/img/portfolio/thumbnails/6.jpg"
+              alt="Portfolio 6"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END PORTFOLIO SECTION -->
+
+    <!-- =============================================
+         CONTACT SECTION
+         - Contact form with floating labels (Bootstrap 5 feature)
+         - id="contact" is the anchor target from navbar
+         - form-floating makes label animate above input on focus
+         ============================================= -->
+    <section class="page-section" id="contact">
+      <div class="container px-4 px-lg-5 py-5">
+        <!-- Section heading -->
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+          <div class="col-lg-8 col-xl-6 text-center">
+            <h2 class="mt-0">Let's Get In Touch!</h2>
+            <hr class="divider" />
+            <p class="text-muted mb-5">
+              Ready to start your next project with us? Send us a message and we
+              will get back to you as soon as possible!
+            </p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="row gx-4 gx-lg-5 justify-content-center mb-5">
+          <div class="col-lg-6">
+            <form id="contactForm">
+              <!-- Full Name Input — form-floating = animated label -->
+              <div class="form-floating mb-3">
+                <input
+                  class="form-control"
+                  id="name"
+                  type="text"
+                  placeholder="Enter your name..."
+                />
+                <label for="name">Full name</label>
+              </div>
+
+              <!-- Email Input -->
+              <div class="form-floating mb-3">
+                <input
+                  class="form-control"
+                  id="email"
+                  type="email"
+                  placeholder="name@example.com"
+                />
+                <label for="email">Email address</label>
+              </div>
+
+              <!-- Phone Number Input -->
+              <div class="form-floating mb-3">
+                <input
+                  class="form-control"
+                  id="phone"
+                  type="tel"
+                  placeholder="Phone number"
+                />
+                <label for="phone">Phone number</label>
+              </div>
+
+              <!-- Message Textarea — height set manually to be taller -->
+              <div class="form-floating mb-3">
+                <textarea
+                  class="form-control"
+                  id="message"
+                  placeholder="Enter your message here..."
+                  style="height: 10rem"
+                ></textarea>
+                <label for="message">Message</label>
+              </div>
+
+              <!-- Submit Button — d-grid makes button full width -->
+              <div class="d-grid">
+                <button
+                  class="btn btn-primary btn-xl"
+                  id="submitButton"
+                  type="submit"
+                >
+                  Submit
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <!-- END Contact Form -->
+
+        <!-- Phone Icon (Bootstrap Icons) -->
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+          <div class="col-lg-4 text-center mb-5 mb-lg-0">
+            <!-- bi-phone is a Bootstrap Icon class — make sure bootstrap icons are loaded -->
+            <i class="bi-phone fs-2 mb-3 text-muted"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END CONTACT SECTION -->
+
+    <!-- =============================================
+         FOOTER
+         - Light gray background
+         - Simple centered text with a link to the original template
+         ============================================= -->
+    <footer class="bg-light py-5 text-center text-muted">
+      <div class="container text-center py-3">
+        <h2>
+          This project is from a template:
+          <a href="https://startbootstrap.com/previews/creative">
+            https://startbootstrap.com/previews/creative
+          </a>
+        </h2>
+      </div>
+    </footer>
+    <!-- END FOOTER -->
+  </body>
+</html>
